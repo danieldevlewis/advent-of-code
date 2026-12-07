@@ -50,11 +50,11 @@ loop do
   buttons.each_value do |(op, *args)|
     n = value.public_send(op, *args)
 
-    next if found.include?(n)
+    next if found.include?(n) || n > 9999
 
     found << n
-    queue << n if n <= 9999
+    queue << n
   end
 end
 
-pp found.select { it <= 9999 }.sum
+pp found.sum
