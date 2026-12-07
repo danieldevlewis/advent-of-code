@@ -51,3 +51,6 @@ Style/Documentation:
 
 Naming/MethodParameterName:
   Enabled: false
+
+Style/ItBlockParameter:
+  Enabled: false
